@@ -1,4 +1,4 @@
-**Conhecimento para controles Internos e Auditor Fiscal**
+**Conhecimento para controles Internos/Externo e Auditor Fiscal**
 
 [Auditória Governamental]() <br>
 [Estatistica]() <br>
