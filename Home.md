@@ -1,11 +1,16 @@
 **Conhecimento para controles Internos/Externo e Auditor Fiscal**
 
-[Auditória Governamental]() <br>
-[Estatistica]() <br>
-[Contabilidade no setor público]() <br>
-[Economia no Setor Público]() <br>
-[Analises das Demonstrações Contábeis]() <br>
-[Administração Financeira e Orçamentaria]() <br>
+[Língua Portuguesa]() <br>
+[Direito Constitucional ]() <br>
+[Direito Administrativo]() <br>
+[Direito Financeiro]() <br>
+[Direito Previdenciário]() <br>
+
+[Controle Externo]() <br>
+[Auditoria]() <br>
+[Contabilidade geral]() <br>
+[Contabilidade Pública]() <br>
+[Administração Pública]() <br>
 
 **séries**
 
