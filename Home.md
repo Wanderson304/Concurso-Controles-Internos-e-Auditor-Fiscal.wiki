@@ -25,6 +25,6 @@
 [Curso preparatório - TCE-MA - Auditor de Controle Externo P](https://www.estrategiaconcursos.com.br/curso/tce-ma-auditor-de-controle-externo-pacote/) <br>
 
 
-**séries**
+**Séries**
 
 [Hora da verdade - TCU](https://www.youtube.com/watch?v=X6mBvKcA-Pc&list=PL70rxKg7qWNWWyXarVtxCPbMiqxPFeKZz) <br>
