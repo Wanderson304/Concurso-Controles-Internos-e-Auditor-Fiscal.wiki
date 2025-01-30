@@ -12,7 +12,7 @@
 [Direito Financeiro]() <br>
 [Direito Previdenciário]() <br>
 
-[Controle Externo]() <br>
+[Controle Externo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/09.9-Controles-Externos) <br>
 [Auditoria]() <br>
 [Auditória Governamental]() <br>
 
