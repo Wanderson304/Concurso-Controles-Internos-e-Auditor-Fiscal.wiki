@@ -6,27 +6,22 @@ Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Conc
 [Último Edital - 2005](https://dhg1h5j42swfq.cloudfront.net/2023/02/06112737/edital-tce-ma-2005.pdf?utm_source=google&utm_medium=cpc&utm_campaign=ec-tri-vd-gsh-mpu) <br>
 [Apostila]() <br>
 
-[Língua Portuguesa]() <br>
-[Raciocínio Lógico Matemático]() <br>
-[Matemática Financeira e Estatística]() <br>
 
-[Direito Constitucional ]() <br>
-[Direito Administrativo]() <br>
-[Direito Financeiro]() <br>
-[Direito Previdenciário]() <br>
+[Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
+[Contabilidade Pública]() <br>
+[Sistema normativo anticorrupção](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-%E2%80%90-Sistema-Normativo-Anticorrup%C3%A7%C3%A3o) <br>
+[Direito Tributario](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Tributario) <br>
+[Legislação tributaria]() <br>
 
+[Controle Interno]() <br>
 [Controle Externo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/09.9-Controles-Externos) <br>
 [Auditoria]() <br>
 [Auditória Governamental]() <br>
 
-[Contabilidade geral]() <br>
-[Contabilidade Pública]() <br>
-[Administração Pública]() <br>
 
 **Maratonas**
 
 [Curso preparatório - TCE-MA - Auditor de Controle Externo P](https://www.estrategiaconcursos.com.br/curso/tce-ma-auditor-de-controle-externo-pacote/) <br>
-
 
 **Séries**
 
