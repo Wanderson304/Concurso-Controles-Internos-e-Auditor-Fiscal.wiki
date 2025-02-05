@@ -35,9 +35,6 @@ Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Conc
 **Maratonas**
 
 [Curso preparatório - TCE-MA - Auditor de Controle Externo P](https://www.estrategiaconcursos.com.br/curso/tce-ma-auditor-de-controle-externo-pacote/) <br>
-
-**Séries**
-
 [Hora da verdade - TCU](https://www.youtube.com/watch?v=X6mBvKcA-Pc&list=PL70rxKg7qWNWWyXarVtxCPbMiqxPFeKZz) <br>
 [Concurso SEFAZ RJ - Pré-Edital: Sprint de Questões Cebraspe](https://www.youtube.com/watch?v=bcBFP5mzleI) <br>
 [Reta Final SEFAZ PR - Pós-Edital: Raciocínio Lógico-Matemático - Prof. Jhoni Zini](https://www.youtube.com/watch?v=KxGlGNCqwTA) <br>
