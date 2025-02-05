@@ -6,7 +6,7 @@ Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Conc
 [Último Edital - 2005](https://dhg1h5j42swfq.cloudfront.net/2023/02/06112737/edital-tce-ma-2005.pdf?utm_source=google&utm_medium=cpc&utm_campaign=ec-tri-vd-gsh-mpu) <br>
 [Apostila]() <br>
 
-[Informática para concursos](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki/0-Inform%C3%A1tica-para-concurso---Geral) <br>
+[Informática para concursos](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki/0-Inform%C3%A1tica-para-concurso---Geral) - (Fazer em paralelo) <br>
 [Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
 [Contabilidade Pública]() <br>
 [Analises das Demostrações Contábeis]() <br>
