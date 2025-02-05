@@ -8,6 +8,7 @@ Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Conc
 
 [Língua Portuguesa]() <br>
 [Raciocínio Lógico Matemático]() <br>
+[Matemática Financeira e Estatística]() <br>
 
 [Direito Constitucional ]() <br>
 [Direito Administrativo]() <br>
