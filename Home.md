@@ -16,6 +16,7 @@ Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Conc
 [Direito Tributario](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Tributario) <br>
 [Legislação tributaria]() <br>
 [Legislação Aduaneira]() <br>
+[Legislação das receitas não tributárias]() <br>
 
 [Controles Interno]() <br>
 [Controles Externo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/09.9-Controles-Externos) <br>
