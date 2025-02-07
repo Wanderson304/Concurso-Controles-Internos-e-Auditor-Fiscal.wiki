@@ -1,4 +1,4 @@
-**Gerenciamento de estudos - Foco TEC MA*
+**Gerenciamento de estudos - Auditor Fiscal da Receita Federal**
 
 Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki) <br>
 
