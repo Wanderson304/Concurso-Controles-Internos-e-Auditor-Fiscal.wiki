@@ -1,3 +1,6 @@
+
+[Curso Plano de estudos Auditor Fiscal](https://dashboard.kiwify.com.br/courses) - ... <br>
+
 [Informática para concursos](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki/0-Inform%C3%A1tica-para-concurso---Geral) - (Fazer em paralelo) <br>
 [Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
 [Contabilidade Pública]() <br>
