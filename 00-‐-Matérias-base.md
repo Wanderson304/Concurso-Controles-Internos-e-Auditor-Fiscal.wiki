@@ -1,6 +1,6 @@
 **Matérias base**
 
-**Obs:** As matérias abaixo são comum a cargos de Auditor Fiscal e Controles Interno e Externos
+**Obs:** As matérias abaixo são comum a cargos especifico de Auditor Fiscal e Controles Interno e Externos
 
 
 [Curso Plano de estudos Auditor Fiscal](https://dashboard.kiwify.com.br/courses) - Pilar: CONSTÂNCIA - ... <br>
