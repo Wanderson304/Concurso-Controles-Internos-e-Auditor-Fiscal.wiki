@@ -11,12 +11,6 @@
 [Analises das Demostrações Contábeis]() <br>
 [Economia e Finanças Públicas]() <br>
 
-[Sistema normativo anticorrupção](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-%E2%80%90-Sistema-Normativo-Anticorrup%C3%A7%C3%A3o) <br>
-[Direito Tributario](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Tributario) <br>
-[Legislação tributaria]() <br>
-[Legislação Aduaneira]() <br>
-[Legislação das receitas não tributárias]() <br>
-
 [Controles Interno]() <br>
 [Controles Externo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/09.9-Controles-Externos) <br>
 
@@ -25,4 +19,11 @@
 [Auditoria Externa]() <br>
 [Auditória Governamental]() <br>
 [Auditória fiscal]() <br>
+
+[Sistema normativo anticorrupção](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-%E2%80%90-Sistema-Normativo-Anticorrup%C3%A7%C3%A3o) <br>
+[Direito Tributario](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Tributario) <br>
+[Legislação tributaria]() <br>
+[Legislação Aduaneira]() <br>
+[Legislação das receitas não tributárias]() <br>
+
 
