@@ -1,4 +1,4 @@
-**Gerenciamento de estudos - Auditor Fiscal da Receita Federal**
+**Gerenciamento de estudos - Auditor Fiscal e Auditor de Controles**
 
 Associado a [Concurso conhecimentos Gerais](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki) <br>
 
