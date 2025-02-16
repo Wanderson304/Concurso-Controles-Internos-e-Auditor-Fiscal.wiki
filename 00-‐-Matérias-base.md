@@ -22,7 +22,7 @@
 
 [Sistema normativo anticorrupção](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-%E2%80%90-Sistema-Normativo-Anticorrup%C3%A7%C3%A3o) <br>
 [Direito Tributario](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Tributario) <br>
-[Legislação tributaria]() <br>
+[Legislação tributaria](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/Legisla%C3%A7%C3%A3o-tributaria) <br>
 [Legislação Aduaneira]() <br>
 [Legislação das receitas não tributárias]() <br>
 
